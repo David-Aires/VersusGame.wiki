@@ -9,12 +9,7 @@ C'est un jeu en 2D et les joueurs se déplacent de case en case.
 Chaque combattant contrôle un personnage dont le type est à définir avant de débuter la partie.
 Les types disponibles sont nain, elfe, magicien, troll, homme,démon.
 
-![Nain]( https://br.pinterest.com/pin/818881144717572031/)
-![Elfe](https://br.pinterest.com/pin/807833251886364201/  )
-![Magicien](https://br.pinterest.com/pin/410601691024273479/ ou https://br.pinterest.com/pin/258957047304209293/ )
-![Troll](http://jeanlinnhoff.com/?portfolio_item=troll )
-![Homme](http://jeanlinnhoff.com/?portfolio_item=viscious-jester )
-![Démon]( https://br.pinterest.com/pin/66709638211044050/)
+
 
 
 Ils ont la possibilité d'utiliser plusieurs capacités, cette capacité sera effective pendant un seul des trois tours d'une manche. Les trois capacités peuvent être activées pendant le même tour.
@@ -32,7 +27,7 @@ Les capacités de chaque type de perso:
 
 **[Elfe]-->(esquive, appel de la nature,mirage, )**
 
-**esquive:**permet d'éviter une attaque ou un sort (pour les pièges permet de ne pas tomber dedans)
+**esquive:** permet d'éviter une attaque ou un sort (pour les pièges permet de ne pas tomber dedans)
 
 **appel de la nature:** en fonction du terrain, un élément de la zone "attaquera" l'adversaire
 
