@@ -1,2 +1,2 @@
-Code by Aires David & Lebrun Quentin
+Code by Aires David & Lebrun Quentin  
 Wiki and JavaDoc by Berger Romain
