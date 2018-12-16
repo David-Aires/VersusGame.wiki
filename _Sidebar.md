@@ -1,2 +1,2 @@
-Description du jeu  
-Règles du jeu
+* [Présentation du jeu](https://github.com/David-Aires/VersusGame/wiki)
+* [Règles du jeu](https://github.com/David-Aires/VersusGame/wiki)
