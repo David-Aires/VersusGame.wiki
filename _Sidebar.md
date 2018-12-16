@@ -1,2 +1,2 @@
-Test  
-Test two
+Description du jeu  
+Règles du jeu
