@@ -28,7 +28,7 @@ The capacities of each type of character:
 
 **[Elf]-->(dodging, nature's call, mirage, )**
 
-**Avoidance: Avoids an attack or spell (for traps, does not fall into it)
+**Avoidance:** Avoids an attack or spell (for traps, does not fall into it)
 
 **nature call:** depending on the terrain, an element of the zone will "attack" the opponent
 
@@ -38,7 +38,7 @@ The capacities of each type of character:
 
 **teleportation:** allows you to go beyond obstacles (max 2 boxes)
 
-**Magic globe: Magic sphere protecting from any attack
+**Magic globe:** Magic sphere protecting from any attack
 
 **Identity theft:** can use the opponent's ability
 
@@ -46,21 +46,21 @@ The capacities of each type of character:
 
 **Chasm:** makes a row of 3 boxes unusable
 
-**return: the opponent then returns to his point of appearance
+**return:** the opponent then returns to his point of appearance
 
-**Stunning scream: immobilizes the opponent for 1 turn
+**Stunning scream:** immobilizes the opponent for 1 turn
 
 **[Man]-->(stunning, drilling, sprinting)**
 
 **Overwhelming:** makes the opponent unable to activate his abilities (must be at least 3 squares away from the opponent)
 
-**Drilling: with his weapon, he is able to make his way through an obstacle (max 1 box)
+**Drilling:** with his weapon, he is able to make his way through an obstacle (max 1 box)
 
 **sprint:** allows you to move forward 2 free squares
 
 **[Demon]-->(black hole, invisible, curse)**
 
-**Black hole: trap exterminating the opponent. 
+**Black hole:** trap exterminating the opponent. 
 
 **invisible:** it disappears from the map.
 
