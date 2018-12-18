@@ -16,7 +16,7 @@ Versus is a memory game because the ultimate goal is to memorize the most direct
 
 ***
 
-**French:**
+**Français:**
 
 
 ![](https://i.imgur.com/4mbwaka.png)
