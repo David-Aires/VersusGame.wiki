@@ -14,7 +14,6 @@ Travel is done on a turn-by-turn basis.
 
 Versus being a memory game, the final objective is to memorize the most direct route to the opposing side, while avoiding the traps of course.
 
-Translated with www.DeepL.com/Translator
 
 ![](https://i.imgur.com/4bjrgan.png)
 * The first player to reach the opposing side wins the game.  
