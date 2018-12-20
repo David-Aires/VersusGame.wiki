@@ -28,16 +28,16 @@ Versus being a memory game, the final objective is to memorize the most direct r
 ![](https://i.imgur.com/4mbwaka.png)
 
 
-Versus est un jeu en réseau pour deux joueurs maximums.
+Versus est un jeu en réseau pour deux joueurs maximum.
 
 Ils commencent chacun de leur côté, c’est-à-dire de part et d’autre du terrain. Cette surface de jeu fait 15 cases sur 15 cases. 
 
-Pour être victorieux, le joueur va devoir atteindre le camp adverse. Ainsi il se fraye un chemin à travers le terrain remplis de pièges. 
+Pour être victorieux, le joueur va devoir atteindre le camp adverse. Ainsi il se fraye un chemin à travers le terrain rempli de pièges. 
 Des bonus sont présents sur la carte. Leur utilisation doit être judicieuse car un bonus mal exploité nuirait à la bonne avancée du joueur.
 
-Les déplacements se font au tour par tour.
+Les joueurs se déplacent chacun à leur tour.
 
-Versus étant un jeu de mémorisation, l’objectif final est de réussir à mémoriser la route la plus directe menant au camp adverse, tout en évitant les pièges évidemment.
+Versus étant un jeu de mémorisation, l’objectif final est de parvenir à mémoriser la route la plus directe menant au camp adverse, tout en évitant les pièges évidemment.
 
 #
 ![](https://i.imgur.com/vMJM07y.png)
