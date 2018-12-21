@@ -1,1 +1,1 @@
-![](https://imgur.com/a/YTe3vGx.png)
+![](https://github.com/David-Aires/VersusGame/blob/master/UML_projetJava_G11.png)
